@@ -1,3 +1,5 @@
 ## Customize Messages
+(WIP)
 
-## Customize Startup Islands
+## Customize Startup Island
+(WIP)
