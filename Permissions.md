@@ -1,0 +1,9 @@
+### Skylands Permissions
+
+You can use permission managers such as [LuckPerms](https://modrinth.com/mod/luckperms), [Player Roles](https://modrinth.com/mod/player-roles) or etc to grant these permissions.
+
+### `skylands.world.protection.bypass`
+Allows eligible players to bypass world protection in the hub or on islands.
+
+### Command Permissions
+See [wiki/commands](https://github.com/tyap-lyap/skylands/wiki/commands) for command permissions.
