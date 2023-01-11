@@ -22,7 +22,7 @@ Toggles update checker that notifies players with either permission or operator 
 Default: `true`
 
 ### teleportAfterIslandCreation
-Automatically teleports player on their newly create Island.  
+Automatically teleports player on their newly created Island.  
 Default: `false`
 
 ### createIslandOnPlayerJoin
