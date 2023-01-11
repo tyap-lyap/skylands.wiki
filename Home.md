@@ -1,4 +1,4 @@
-### About the Mod
+### About
 <!-- modrinth_exclude.start -->
 <img align="right" width="128" src="https://raw.githubusercontent.com/tyap-lyap/skylands/1.19/src/main/resources/assets/skylands/icon.png">
 <!-- modrinth_exclude.end -->
