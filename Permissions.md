@@ -3,5 +3,8 @@ This is a permissions page listing all of the Skylands mod non-command permissio
 ### `skylands.world.protection.bypass`
 Allows eligible players to bypass world protection in the hub or on islands.
 
+### `skylands.update.checker.notify`
+Notifies eligible players about newly released Skylands update.
+
 ### Command Permissions
 See [wiki/commands](https://github.com/tyap-lyap/skylands/wiki/commands) for command permissions.
