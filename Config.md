@@ -30,7 +30,7 @@ Defines island deletion cooldown measured in seconds.
 Default: `86400` (24 hours)
 
 ### updateCheckerEnabled
-Toggles update checker that notifies players with either permission or operator level 4 when a new Skylands update drops.  
+Toggles update checker that notifies players with either [permission](https://github.com/tyap-lyap/skylands/wiki/Permissions#skylandsupdatecheckernotify) or operator level 4 when a new Skylands update drops.  
 Default: `true`
 
 ### teleportAfterIslandCreation
