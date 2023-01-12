@@ -60,8 +60,8 @@ Changes the spawn position of the Hub.
 **/force-sl toggle-hub-protection | `skylands.force.hub.protection`**  
 Enables/disables the world protection of the Hub.
 
-**/force-sl config \<option> | `skylands.config`**  
+**/force-sl config \<option> | `skylands.force.config`**  
 Settings config options.
 
-**/force-sl reload | `skylands.config`**  
+**/force-sl reload | `skylands.force.config`**  
 Reloads config from json file.
