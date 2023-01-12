@@ -7,7 +7,7 @@ By default, all of the user commands are available for everyone.
 Creates a new Island.
 
 **/sl delete | `skylands.delete`**  
-Deletes your Island. Has a 24 hours cooldown.
+Deletes your Island. [Has a 24 hours cooldown](https://github.com/tyap-lyap/skylands/wiki/Config#islanddeletioncooldown).
 
 **/sl home | `skylands.home`**  
 Teleports you to your Island.
@@ -59,3 +59,9 @@ Changes the spawn position of the Hub.
 
 **/force-sl toggle-hub-protection | `skylands.force.hub.protection`**  
 Enables/disables the world protection of the Hub.
+
+**/force-sl config \<option> | `skylands.config`**  
+Settings config options.
+
+**/force-sl reload | `skylands.config`**  
+Reloads config from json file.
