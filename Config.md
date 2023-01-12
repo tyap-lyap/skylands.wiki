@@ -17,6 +17,18 @@ Default: `0.5, 75.0, 0.5`
 Position of the visit spawn on a newly created Island.  
 Default: `0.5, 75.0, 0.5`
 
+### defaultHubPos
+Position of the hub in a newly created world.  
+Default: `0.5, 75.0, 0.5`
+
+### hubProtectedByDefault
+Toggles world protection of the hub in a newly created world.  
+Default: `false`
+
+### islandDeletionCooldown
+Defines island deletion cooldown measured in seconds.  
+Default: `86400` (24 hours)
+
 ### updateCheckerEnabled
 Toggles update checker that notifies players with either permission or operator level 4 when a new Skylands update drops.  
 Default: `true`
@@ -27,6 +39,7 @@ Default: `false`
 
 ### createIslandOnPlayerJoin
 Automatically creates a new Island for a player on their first join.  
+**(Warning: currently not implemented.)**  
 Default: `false`
 
 ### rightClickHarvestEnabled
