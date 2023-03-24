@@ -1,4 +1,4 @@
-This is the config page listing all of the Skylands mod config options and their description.
+This is the config page listing all the Skylands mod config options and their description.
 
 ### readDocs
 Dummy option advertising this documentation in the json config.  
@@ -34,12 +34,12 @@ Toggles update checker that notifies players with either [permission](https://gi
 Default: `true`
 
 ### teleportAfterIslandCreation
-Automatically teleports player on their newly created Island.  
+Automatically teleports player to their newly created Island.  
 Default: `false`
 
 ### createIslandOnPlayerJoin
 Automatically creates a new Island for a player on their first join.  
-**(Warning: currently not implemented.)**  
+**(Warning: Only implemented since 0.3.5+1.19.4 and above.)**  
 Default: `false`
 
 ### rightClickHarvestEnabled
