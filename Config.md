@@ -4,22 +4,17 @@ This is the config page listing all the Skylands mod config options and their de
 Dummy option advertising this documentation in the json config.  
 Default: `https://github.com/tyap-lyap/skylands/wiki`
 
-### configFormat
-Config saving format, it can only be either `nbt` or `json`. When set to `nbt` saves config individually for each world.  
-**(Warning: currently not implemented.)**  
-Default: `json`
-
 ### defaultSpawnPos
 Position of the home spawn on a newly created Island.  
-Default: `0.5, 75.0, 0.5`
+Default: `x: 0.5, y: 75.0, z: 0.5, yaw: 0.0, pitch: 0.0`
 
 ### defaultVisitsPos
 Position of the visit spawn on a newly created Island.  
-Default: `0.5, 75.0, 0.5`
+Default: `x: 0.5, y: 75.0, z: 0.5, yaw: 0.0, pitch: 0.0`
 
 ### defaultHubPos
 Position of the hub in a newly created world.  
-Default: `0.5, 75.0, 0.5`
+Default: `x: 0.5, y: 80.0, z: 0.5, yaw: 0.0, pitch: 0.0`
 
 ### hubProtectedByDefault
 Toggles world protection of the hub in a newly created world.  
