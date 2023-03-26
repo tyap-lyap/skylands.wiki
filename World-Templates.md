@@ -1,2 +1,3 @@
 ## About
-World templates is one of the Skylands features, this feature will copy your template world and paste it into a newly created island/nether/hub. In order for this feature to work, simply copy your desired world into your game folder and call it `island_template` for island, `nether_template` for nether, and `hub_template` for hub.
+World template is Skylands' experimental feature, this feature will copy your template world and paste it into a newly created island/nether/hub. In order for this feature to work, simply copy your desired world into your game folder and call it `island_template` for island, `nether_template` for nether, and `hub_template` for hub.  
+**(Warning: Only implemented since 0.3.6+1.19.4 and above.)**
