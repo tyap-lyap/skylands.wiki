@@ -51,13 +51,16 @@ Enables/disables the ability to visit your Island for non-member players.
 ## Admin Commands
 Admin commands are only available for players with either permissions or operator level 4.
 
-**/force-sl delete-island | `skylands.force.delete`**  
+**/force-sl delete | `skylands.force.delete`**  
 Deletes an Island of the specified player without applying a cooldown.
 
-**/force-sl set-hub-pos | `skylands.force.hub.position`**  
+**/force-sl visit | `skylands.force.visit`**  
+Teleports you to an Island of the specified player, bypassing lock and ban.
+
+**/force-sl hub set-spawn-pos | `skylands.force.hub.position`**  
 Changes the spawn position of the Hub.
 
-**/force-sl toggle-hub-protection | `skylands.force.hub.protection`**  
+**/force-sl hub toggle-protection | `skylands.force.hub.protection`**  
 Enables/disables the world protection of the Hub.
 
 **/force-sl config \<option> | `skylands.force.config`**  
