@@ -12,4 +12,4 @@ This is the config page listing all the Skylands mod config options, their descr
 | updateCheckerEnabled | `true` | Toggles update checker that notifies players with either [permission](https://github.com/tyap-lyap/skylands/wiki/Permissions#skylandsupdatecheckernotify) or operator level 4 when a new Skylands update drops. |
 | teleportAfterIslandCreation | `false` | Automatically teleports player to their newly created Island. |
 | createIslandOnPlayerJoin | `false` | Automatically creates a new Island for a player on their first join. **(Warning: Only implemented since 0.3.5+1.19.4 and above.)** |
-| rightClickHarvestEnabled | `true` | Toggles right-click harvest feature. (Deprecated since 0.3.12) |
+| rightClickHarvestEnabled | `true` | Toggles right-click harvest feature. **(Warning: Deprecated since 0.3.12+1.20.2)** |
