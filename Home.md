@@ -4,7 +4,7 @@
 Skylands is a Minecraft mod/plugin for fabric loader. Simple Skyblock Islands generator and manager.
 
 ### Wiki
-Welcome to the official Skylands wiki, here you can learn about the mod in more in-depth, see all of the commands, and find some useful tutorials related to Skylands.
+Welcome to the official Skylands wiki, here you can learn about the mod in more in-depth, see all the commands, and find some useful tutorials related to Skylands.
 
 ### Links
 [Discord Server](https://discord.gg/DcemWeskeZ) | [Modrinth Page](https://modrinth.com/mod/skylands) | [CurseForge Page](https://curseforge.com/minecraft/mc-mods/skylands-fabric)
