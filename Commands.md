@@ -1,7 +1,7 @@
-This is the commands page listing all of the Skylands mod commands, their description, and permissions.
+This is the commands page listing all the Skylands mod commands, their description, and permissions.
 
 ## User Commands
-By default, all of the user commands are available for everyone.
+By default, all the user commands are available for everyone.
 
 | Command | Permission | Description | 
 | ------------------ | ------------------------ | --------------------------------- | 
@@ -22,13 +22,14 @@ By default, all of the user commands are available for everyone.
 | /sl settings toggle-visits | `skylands.settings.lock` | Enables/disables the ability to visit your Island for non-member players. |
 
 ## Admin Commands
-Admin commands are only available for players with either permissions or operator level 4.
+Admin commands are only available for players with either permissions or operator level 4. (For versions 0.3.14 and below the root command is `sl-force` instead of `skylands-admin`)
 
 | Command | Permission | Description | 
 | ------------------ | ------------------------ | --------------------------------- | 
-| /force-sl delete | `skylands.force.delete` | Deletes an Island of the specified player without applying a cooldown. |
-| /force-sl visit | `skylands.force.visit` | Teleports you to an Island of the specified player, bypassing lock and ban. |
-| /force-sl hub set-spawn-pos | `skylands.force.hub.position` | Changes the spawn position of the Hub. |
-| /force-sl hub toggle-protection | `skylands.force.hub.protection` | Enables/disables the world protection of the Hub. |
-| /force-sl config \<option> | `skylands.force.config` | Settings config options. |
-| /force-sl config reload | `skylands.force.config` | Reloads config from JSON file. |
+| /skylands-admin delete | `skylands.admin.delete` | Deletes an Island of the specified player without applying a cooldown. |
+| /skylands-admin visit | `skylands.admin.visit` | Teleports you to an Island of the specified player, bypassing lock and ban. |
+| /skylands-admin hub set-spawn-pos | `skylands.admin.hub.position` | Changes the spawn position of the Hub. |
+| /skylands-admin hub toggle-protection | `skylands.admin.hub.protection` | Enables/disables the world protection of the Hub. |
+| /skylands-admin config \<option> \<value> | `skylands.admin.config` | Settings config options. |
+| /skylands-admin config reload | `skylands.admin.config` | Reloads config from JSON file. |
+| /skylands-admin config reset| `skylands.admin.config` | Resets config to its default state. |
